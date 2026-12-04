@@ -9,11 +9,11 @@ authors:
 repository-code: "https://github.com/hentablihamza/practical-biopython-course"
 url: "https://github.com/hentablihamza/practical-biopython-course"
 abstract: >
-  A hands-on, 12-notebook course that teaches Biopython from Python basics to sequence
-  analysis, NCBI Entrez, BLAST, pairwise and multiple alignment, protein analysis,
+  Twelve Colab notebooks on Biopython, from Python basics through sequence analysis,
+  NCBI Entrez, BLAST, pairwise and multiple alignment, protein analysis,
   phylogenetics, and protein-ligand structures with Bio.PDB, following the drug target EGFR
-  with real public data from NCBI, UniProt, and the PDB. Every notebook runs in Google Colab
-  with one click.
+  with public data from NCBI, UniProt, and the PDB. Open any notebook in Google Colab;
+  the first cell installs what you need.
 keywords:
   - Biopython
   - bioinformatics
