@@ -1,12 +1,12 @@
 # Practical Biopython Course
 
-**A hands-on, 12-notebook course that takes you from Python basics to sequence analysis, BLAST, alignments, phylogenetics, and protein–ligand structures with Biopython — all in your browser with Google Colab.**
+**Twelve Colab notebooks on Biopython, from Python basics through BLAST, alignments, phylogenetics, and protein–ligand structures.**
 
 [![CI](https://github.com/hentablihamza/practical-biopython-course/actions/workflows/ci.yml/badge.svg)](https://github.com/hentablihamza/practical-biopython-course/actions/workflows/ci.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%20%7C%203.11-blue.svg)](https://www.python.org)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-biopython-course/blob/main/notebooks/01_python_refresher_biopython_setup.ipynb)
 
-Every notebook runs end to end on free [Google Colab](https://colab.research.google.com) with **one click** — no installation, no setup. The course follows one real drug target from gene to drug-bound structure: **EGFR**, the epidermal growth factor receptor targeted by lung-cancer drugs such as erlotinib and osimertinib. All data are **real, public records** from NCBI, UniProt, and the PDB, and never invented numbers.
+Open any notebook in [Google Colab](https://colab.research.google.com); the first cell installs what you need. The course follows one real drug target from gene to drug-bound structure: **EGFR**, the epidermal growth factor receptor targeted by lung-cancer drugs such as erlotinib and osimertinib. All datasets are public records from NCBI, UniProt, and the PDB; sources and retrieval dates are in [`data/README.md`](data/README.md).
 
 ![Binding-pocket conservation](docs/pocket_conservation.png)
 
@@ -39,7 +39,7 @@ Click a badge to open that notebook in Colab, or browse the [`notebooks/`](noteb
 | 11 | Phylogenetics | distance matrices, UPGMA & neighbour-joining trees, rooting, Newick, bootstrap support | [![Open](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-biopython-course/blob/main/notebooks/11_phylogenetics.ipynb) |
 | 12 | Mini project: target → structure | UniProt → sequence → BLAST → alignment → PDB → binding-pocket conservation and selectivity | [![Open](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-biopython-course/blob/main/notebooks/12_mini_project_target_to_structure.ipynb) |
 
-Each notebook has clear **learning objectives**, explanations in Markdown, runnable code, and **exercises with collapsible solutions**. Work them in order — later notebooks reuse ideas and data from earlier ones.
+Each notebook has clear **learning objectives**, explanations in Markdown, runnable code, and **exercises with collapsible solutions**. Work them in order. Later notebooks reuse ideas and data from earlier ones.
 
 ## How to use it
 
@@ -92,7 +92,7 @@ This course is part of a small set of open tools and courses for computational d
 
 ## Author
 
-**Hamza Hentabli, Ph.D.** — AI/ML drug discovery & cheminformatics scientist, and former teacher who has mentored Ph.D. and master's students. This course distills that teaching into material anyone can run.
+Hamza Hentabli, Ph.D., works in AI/ML drug discovery and cheminformatics. He previously taught at university and has supervised Ph.D. and master's students. This is the Biopython material from those courses, written so it runs in Colab.
 
 - GitHub: [@hentablihamza](https://github.com/hentablihamza)
 - Google Scholar: [publications](https://scholar.google.com/citations?user=-7dUlnMAAAAJ)
